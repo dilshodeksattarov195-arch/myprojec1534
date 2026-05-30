@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploadercalidate",
+        "uuid": 7168382,
+        "checksum": "4afhy"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
